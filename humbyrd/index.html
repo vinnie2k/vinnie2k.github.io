@@ -10,7 +10,8 @@
 @font-face{font-family:Inter;font-weight:800;src:url(inter-ExtraBold.woff2)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:#050608;color:#e8ecf2;color-scheme:dark;font:17px/1.55 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
-.w{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+.w{max-width:1280px;margin:auto;padding-inline:clamp(16px,4vw,48px)}
+p{text-wrap:pretty}
 a{color:inherit}img{display:block;max-width:100%;height:auto}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}
 nav{display:flex;justify-content:flex-end;gap:8px;padding-block:20px}
@@ -37,7 +38,7 @@ li{display:flex;flex-direction:column}li p{margin:0 0 18px}
 .win .go{outline:3px solid #b3261e;outline-offset:2px;font-weight:600}
 .win.ss{background:#0b4f9e;color:#fff}.win.ss span{color:#111}.win.ss u{align-self:flex-start;outline:3px solid #e6c568;outline-offset:3px}
 .win.ss .go{outline-color:#e6c568}
-.note{margin:28px 0 0;max-width:68ch;font-weight:600}
+.note{margin:28px 0 0}
 .two{padding-block:clamp(40px,6vw,80px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:center}
 .two p{margin:0 0 20px}.two p:last-child{margin:0}
 .don{background:#fff;color:#050608;padding-block:clamp(32px,4vw,52px)}
