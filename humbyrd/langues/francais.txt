@@ -1,4 +1,4 @@
-﻿# Original: f2aab729d947ef55
+﻿# Original: bc2c9b8b5eb42c49
 # HumByrd - Français
 #
 # To change a text, edit what follows the = sign, save, then close and reopen the HumByrd window.
@@ -59,10 +59,10 @@ N_END = Fin
 MENU = Menu
 # Presets...
 M_PRESETS = Préréglages...
-# Near
-PRES = Près
 # Presets
 PRESETS = Préréglages
+# Near
+PRES = Près
 # Mode
 MODE = Mode
 # Manual
@@ -293,10 +293,10 @@ S_MOLETTE = Molette 2
 S_APPREND = Cliquez un numéro, puis bougez la commande du clavier.
 # Position A and B
 R0 = Position A et B
-# Next source A
-R13 = Source A suivante
 # Detune
 R1 = Detune
+# Next source A
+R13 = Source A suivante
 # Next source B
 R14 = Source B suivante
 # Next combination

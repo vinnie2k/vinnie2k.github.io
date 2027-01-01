@@ -1,4 +1,4 @@
-﻿# Original: bd97c77ffd068fb9
+﻿# Original: e1523601e9b1afa1
 # HumByrd - English
 #
 # To change a text, edit what follows the = sign, save, then close and reopen the HumByrd window.
@@ -33,8 +33,8 @@ N_START = Start
 N_END = End
 MENU = Menu
 M_PRESETS = Presets...
-PRES = Near
 PRESETS = Presets
+PRES = Near
 MODE = Mode
 MANUEL = Manual
 RESET = Reset
@@ -150,8 +150,8 @@ S_BANDE = Touch strip
 S_MOLETTE = Wheel 2
 S_APPREND = Click a number, then move the control on your keyboard.
 R0 = Position A and B
-R13 = Next source A
 R1 = Detune
+R13 = Next source A
 R14 = Next source B
 R15 = Next combination
 R16 = Resonance A and B
