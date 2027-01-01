@@ -1,0 +1,547 @@
+﻿# Original: f2aab729d947ef55
+# HumByrd - Français
+#
+# To change a text, edit what follows the = sign, save, then close and reopen the HumByrd window.
+# To add a language, copy this file and give it the name of the language. That name appears in the menu.
+# Lines starting with # are notes: here, the English text. A | starts a new line.
+# A missing text is shown in English. PRESET names hold 15 letters at most, fewer with accents.
+# HumByrd never overwrites a file you have changed. Delete the file to get the original back.
+
+# Feeling lucky? Create a
+HASARD = Envie de hasard ? Créer
+# Surprise
+SURPRISE = Surprise
+# 1. Oscillator
+OSC = 1. Oscillateur
+# 4. Combination
+COMB = 4. Combinaison
+# 5. Envelope
+ENV = 5. Enveloppe
+# Octave
+OCTAVE = Octave
+# Resonance
+RES = Résonance
+# Env amount
+FENV = Enveloppe
+# Amount
+AMOUNT = Intensité
+# Destination
+DEST = Destination
+# Source
+N_SOURCE = Source
+# Color
+N_COLOR = Couleur
+# Movement
+N_MOVE = Mouvement
+# Blend
+N_BLEND = Mélange
+# Shape
+N_SHAPE = Forme
+# Low
+N_LOW = Grave
+# High
+N_HIGH = Aigu
+# Dark
+N_DARK = Sombre
+# Clear
+N_CLEAR = Clair
+# Still
+N_STILL = Calme
+# Wild
+N_WILD = Fou
+# A only
+N_AONLY = A seul
+# Start
+N_START = Début
+# End
+N_END = Fin
+# Menu
+MENU = Menu
+# Presets...
+M_PRESETS = Préréglages...
+# Near
+PRES = Près
+# Presets
+PRESETS = Préréglages
+# Mode
+MODE = Mode
+# Manual
+MANUEL = Manuel
+# Reset
+RESET = Réinitialiser
+# Colors
+COULEURS = Couleurs
+# Language
+LANGUE = Langue
+# Help
+AIDE = Aide
+# About
+APROPOS = À propos
+# Factory
+USINE = Usine
+# Mine
+AMOI = À moi
+# Import...
+IMPORT = Importer...
+# Donate
+DON = Faire un don
+# Scan to support HumByrd
+SCAN = Scannez pour soutenir HumByrd
+# Close
+FERMER = Fermer
+# Save
+SAVE = Enregistrer
+# Save as new...
+SAVEAS = Copier sous...
+# Duplicate
+DUPLIQUE = Dupliquer
+# Rename
+RENOMME = Renommer
+# Export...
+EXPORT = Exporter...
+# Delete
+SUPPRIME = Supprimer
+# Confirm
+CONFIRME = Confirmer
+# Type
+TYPE = Type
+# Other
+AUTRES = Autres
+# New sound
+NOUVEAU = Nouveau son
+# My sound
+MONSON = Mon son
+# Saved.
+P_FAIT = Enregistré.
+# Yours. Edit it freely.
+P_AMOI = Modifiable librement.
+# Read only. Duplicate it to edit it.
+P_USINE = Lecture seule. Dupliquez-le.
+# Save it to make it yours.
+P_GARDE = Enregistrez-le pour le garder.
+# Save it to keep it.
+P_NEUF = Enregistrez-le pour le garder.
+# Off
+DL_OFF = Non
+# On
+DL_ON = Oui
+# Clean
+DL_CLEAN = Propre
+# Plate
+PLATE = Plaque
+# Hall
+HALL = Salle
+# Cosmic
+COSMIC = Cosmique
+# Dry
+DRY = Sec
+# Wet
+WET = Traité
+# Dry / Wet
+DRYWET = Sec / Traité
+# Time
+DL_TIME = Durée
+# A little
+DL_PEU = Un peu
+# A lot
+DL_TROP = Beaucoup
+# Far
+LOIN = Loin
+# Turns this source on or off.
+I_LETTRE = Allume ou éteint cette source.
+# The basic sound.|Click the arrows to try others.
+I_SOURCE = Le son de base.|Les flèches en proposent d’autres.
+# Left: octave down.|Right: octave up.
+I_OCTAVE = À gauche : octave en dessous.|À droite : octave au-dessus.
+# Left: darker and softer.|Right: clearer and sharper.
+I_COLOR = À gauche : plus sombre et doux.|À droite : plus clair et tranchant.
+# Makes the sound move by itself.|Right: faster and stronger.
+I_MOVE = Le son bouge tout seul.|À droite : plus vite et plus fort.
+# Left: only A.|Right: A and B merge into a new sound.
+I_BLEND = À gauche : A seul.|À droite : A et B fusionnent en un nouveau son.
+# How the sound arrives.|Left: at once. Right: slowly.
+I_START = L’arrivée du son.|À gauche : immédiate. À droite : lente.
+# How the sound fades.|Left: quickly. Right: it lingers.
+I_END = La disparition du son.|À gauche : rapide. À droite : il traîne.
+# Creates a totally random sound.|Click again for another.
+I_SURPRISE = Crée un son totalement aléatoire.|Recliquez pour un autre.
+# Makes a new sound by chance.|Click again for another.
+I_HASARD = Crée un nouveau son au hasard.|Recliquez pour un autre.
+# Shows every setting. The sound stays the same.
+I_EXPERT = Affiche tous les réglages. Le son ne change pas.
+# Meadow
+C0 = Prairie
+# Twilight
+C1 = Crépuscule
+# Lagoon
+C2 = Lagon
+# Ember
+C3 = Braise
+# Glacier
+C4 = Glacier
+# Autumn
+C6 = Automne
+# Drag
+H0 = Glisser
+# Changes a setting.
+HD0 = Change un réglage.
+# Double-click
+H1 = Double-clic
+# Back to the starting value.
+HD1 = Revient à la valeur de départ.
+# Mouse wheel
+H2 = Molette de la souris
+# Changes a setting in small steps.
+HD2 = Change un réglage par petits pas.
+# Click a number
+H3 = Clic sur un chiffre
+# Type the value, then Enter. (Expert)
+HD3 = Tapez la valeur, puis Entrée. (Expert)
+# Click A or B
+H4 = Clic sur A ou B
+# Turns the oscillator on or off.
+HD4 = Allume ou éteint l’oscillateur.
+# Curved arrows
+H5 = Flèches courbes
+# Undo, redo.
+HD5 = Annuler, rétablir.
+# Bass... Surprise
+H6 = Basse... Surprise
+# Creates a totally random sound.
+HD6 = Crée un son totalement aléatoire.
+# Tooltips
+BULLES = Info-bulles
+# On
+OUI = Oui
+# Off
+NON = Non
+# Ctrl+Z
+K0 = Ctrl+Z
+# Undo.
+KD0 = Annule.
+# Ctrl+Y
+K1 = Ctrl+Y
+# Redo.
+KD1 = Rétablit.
+# Ctrl+N
+K2 = Ctrl+N
+# Reset: starts a new sound.
+KD2 = Réinitialise : un nouveau son.
+# Ctrl+S
+K3 = Ctrl+S
+# Saves the preset.
+KD3 = Enregistre le préréglage.
+# Ctrl+Shift+S
+K4 = Ctrl+Maj+S
+# Saves a copy.
+KD4 = Enregistre une copie.
+# Ctrl+O
+K5 = Ctrl+O
+# Opens the presets.
+KD5 = Ouvre les préréglages.
+# Alt+← / →
+K6 = Alt+← / →
+# Previous preset, next preset.
+KD6 = Préréglage précédent, suivant.
+# Ctrl+R
+K7 = Ctrl+R
+# Surprise: a totally random sound.
+KD7 = Surprise : un son totalement aléatoire.
+# Ctrl+E
+K8 = Ctrl+E
+# Switches between N00b and Expert.
+KD8 = Passe de N00b à Expert, et retour.
+# Ctrl+K
+K11 = Ctrl+K
+# Shows or hides the keyboard.
+KD11 = Affiche ou masque le clavier.
+# Q to !
+J0 = Q à !
+# Plays notes.
+JD0 = Joue des notes.
+# Y and X
+J1 = Y et X
+# Octave down, octave up.
+JD1 = Octave plus basse, plus haute.
+# Keyboard
+CLAVIER = Clavier
+# Audio and MIDI...
+M_SON = Son et MIDI...
+# Audio and MIDI
+SON = Son et MIDI
+# Audio
+S_SON = Son
+# Output
+S_SORTIE = Sortie
+# No output
+S_AUCUNE = Aucune sortie
+# Play a sound
+S_JOUER = Jouer un son
+# MIDI keyboards
+S_CLAVIERS = Claviers MIDI
+# A connected keyboard shows up here by itself.
+S_BRANCHE = Un clavier branché apparaît ici tout seul.
+# Knobs
+S_POTARDS = Potards
+# Buttons
+S_BOUTONS = Boutons
+# Touch strip
+S_BANDE = Bande tactile
+# Wheel 2
+S_MOLETTE = Molette 2
+# Click a number, then move the control on your keyboard.
+S_APPREND = Cliquez un numéro, puis bougez la commande du clavier.
+# Position A and B
+R0 = Position A et B
+# Next source A
+R13 = Source A suivante
+# Detune
+R1 = Detune
+# Next source B
+R14 = Source B suivante
+# Next combination
+R15 = Combinaison suivante
+# Resonance A and B
+R16 = Resonance A et B
+# F1
+K9 = F1
+# Opens this page.
+KD9 = Ouvre cette page.
+# Esc
+K10 = Échap
+# Closes the open page.
+KD10 = Ferme la page ouverte.
+# By vinnie2k
+AUTEUR = Par vinnie2k
+# Poly
+POLY = Poly
+# Mono
+MONO = Mono
+# Glide
+GLIDE = Glide
+# Bass
+BASS = Basse
+# Pad
+PAD = Nappe
+# Lead
+LEAD = Lead
+# Pluck
+PLUCK = Pluck
+# 2. Filter
+FILTRE = 2. Filtre
+# 3. LFO
+LFO = 3. LFO
+# Detune
+DETUNE = Désaccord
+# Position
+POS = Position
+# Cutoff
+CUTOFF = Coupure
+# Rate
+RATE = Vitesse
+# Attack
+ATT = Attaque
+# Decay
+DEC = Déclin
+# Sustain
+SUS = Maintien
+# Release
+REL = Relâchement
+# Expert
+EXPERT = Expert
+# A x B
+N_AXB = A x B
+# BPM
+BPM = BPM
+# Sync
+SYNC = Sync
+# Delay
+DELAY = Delay
+# Delay...
+M_DELAY = Delay...
+# PingPong
+DL_PING = PingPong
+# Feedback
+DL_FB = Feedback
+# Reverb
+REVERB = Réverbe
+# Reverb...
+M_REVERB = Réverbe...
+# Studio
+C5 = Studio
+# Sorbet
+C7 = Sorbet
+# Cutoff A
+R2 = Cutoff A
+# Cutoff B
+R3 = Cutoff B
+# LFO A
+R4 = LFO A
+# LFO B
+R5 = LFO B
+# Mix
+R6 = Mix
+# Character
+R17 = Character
+# Synthesizer
+SYNTHE = Synthétiseur
+# Pure
+SOUND_0 = Pur
+# Soft
+SOUND_1 = Doux
+# Bright
+SOUND_2 = Brillant
+# Retro
+SOUND_3 = Rétro
+# Vocal
+SOUND_4 = Vocal
+# Solemn
+SOUND_5 = Solennel
+# Glassy
+SOUND_6 = Cristallin
+# Metallic
+SOUND_7 = Métallique
+# Pulse
+SOUND_8 = Pulse
+# Huge
+SOUND_9 = Énorme
+# Windy
+SOUND_10 = Venteux
+# Edgy
+SOUND_11 = Tranchant
+# Sine
+WAVE_0 = Sinus
+# Triangle
+WAVE_1 = Triangle
+# Saw
+WAVE_2 = Scie
+# Square
+WAVE_3 = Carré
+# Vowel
+WAVE_4 = Voyelle
+# Organ
+WAVE_5 = Orgue
+# Glass
+WAVE_6 = Verre
+# Digital
+WAVE_7 = Numérique
+# Pulse
+WAVE_8 = Pulse
+# Supersaw
+WAVE_9 = Supersaw
+# Noise
+WAVE_10 = Bruit
+# Sync
+WAVE_11 = Sync
+# Cutoff
+DEST_0 = Coupure
+# Position
+DEST_1 = Position
+# Pitch
+DEST_2 = Hauteur
+# Mix
+DEST_3 = Mix
+# 1/8 bar
+RATE_0 = 1/8 mesure
+# 1/4 bar
+RATE_1 = 1/4 mesure
+# 1/2 bar
+RATE_2 = 1/2 mesure
+# 1 bar
+RATE_3 = 1 mesure
+# 2 bars
+RATE_4 = 2 mesures
+# 4 bars
+RATE_5 = 4 mesures
+# 8 bars
+RATE_6 = 8 mesures
+# 16 bars
+RATE_7 = 16 mesures
+# 1/16
+TIME_0 = 1/16
+# 1/8 triplet
+TIME_1 = 1/8 triolet
+# 1/8
+TIME_2 = 1/8
+# 1/8 dotted
+TIME_3 = 1/8 pointé
+# 1/4
+TIME_4 = 1/4
+# 1/4 dotted
+TIME_5 = 1/4 pointé
+# 1/2
+TIME_6 = 1/2
+# Add
+COMB_0 = Ajouter
+# Subtract
+COMB_1 = Soustraire
+# Ring mod
+COMB_2 = Ring mod
+# Modulate
+COMB_3 = Moduler
+# Fold
+COMB_4 = Replier
+# Round Sub
+PRESET_1 = Sub rond
+# Rubber
+PRESET_2 = Caoutchouc
+# Growl
+PRESET_3 = Grognement
+# Night Drive
+PRESET_4 = Route de nuit
+# Deep Organ
+PRESET_5 = Orgue grave
+# Buzzsaw
+PRESET_6 = Tronçonneuse
+# Soft Floor
+PRESET_7 = Sol moelleux
+# Metal Low
+PRESET_8 = Métal grave
+# Slow Dawn
+PRESET_9 = Aube lente
+# Glass Sea
+PRESET_10 = Mer de verre
+# Warm Wool
+PRESET_11 = Laine chaude
+# Choir Fog
+PRESET_12 = Chœur brumeux
+# Wide Sky
+PRESET_13 = Grand ciel
+# Cold Light
+PRESET_14 = Lumière froide
+# Drift
+PRESET_15 = Dérive
+# Old Tape
+PRESET_16 = Vieille bande
+# First Flight
+PRESET_17 = Premier vol
+# Sharp Beak
+PRESET_18 = Bec pointu
+# Whistle
+PRESET_19 = Sifflet
+# Neon
+PRESET_20 = Néon
+# Solo Reed
+PRESET_21 = Anche solo
+# Sync Cry
+PRESET_22 = Cri sync
+# Square One
+PRESET_23 = Case départ
+# Hero
+PRESET_24 = Héros
+# Rain Drops
+PRESET_25 = Pluie fine
+# Toy Box
+PRESET_26 = Petits jouets
+# Wood Tap
+PRESET_27 = Bois frappé
+# Glass Bead
+PRESET_28 = Perle de verre
+# Short Saw
+PRESET_29 = Scie courte
+# Harp Dust
+PRESET_30 = Harpe légère
+# Tin Bell
+PRESET_31 = Clochette
+# Spark
+PRESET_32 = Étincelle
