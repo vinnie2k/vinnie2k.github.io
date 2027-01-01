@@ -1,4 +1,4 @@
-﻿# Original: d21c903060a73973
+﻿# Original: 6f1bc5f48e869e58
 # HumByrd - English
 #
 # To change a text, edit what follows the = sign, save, then close and reopen the HumByrd window.
@@ -156,11 +156,12 @@ IA_QUOI = Ask your AI for a sound or a piece: HumByrd plays it.
 IA_PERMETTRE = Let an AI play
 IA_CLAUDE_D = HumByrd adds itself to Claude's settings.
 IA_CONNECTER = Connect
-IA_CHATGPT_D = Settings, MCP servers, Add. Paste the address.
-IA_ADRESSE = Copy address
+IA_CHATGPT_D = HumByrd adds itself to ChatGPT's settings.
+IA_CHATGPT_Q = Quit ChatGPT and start it again.
+IA_CHATGPT_X = ChatGPT's settings can't be read. Nothing was changed.
 IA_AUCUNE = No Claude or ChatGPT on this PC: use text instead.
-IA_DEMANDER = 1. Ask
 IA_DEMANDE = My request:
+IA_DEMANDER = 1. Ask
 IA_DEMANDER_D = Paste them into your AI, then write your request.
 IA_CONSIGNES = Copy instructions
 IA_ECOUTER = 2. Listen
@@ -168,8 +169,7 @@ IA_ECOUTER_D = Copy the AI's answer: HumByrd plays it.
 IA_COLLER = Paste answer
 IA_ILLISIBLE = Not readable. Copy the AI's whole answer.
 IA_COPIE = Copied
-IA_QUITTER = Quit Claude: right-click its icon near the clock.
-IA_ATTEND = HumByrd waits, then reopens Claude.
+IA_QUITTER = Quit Claude and start it again.
 IA_ANNULER = Cancel
 IA_BRANCHE = Connected.
 IA_DECONNECTER = Disconnect
@@ -198,8 +198,8 @@ S_BANDE = Touch strip
 S_MOLETTE = Wheel 2
 S_APPREND = Click a number, then move the control on your keyboard.
 R0 = Position A and B
-R13 = Next source A
 R1 = Detune
+R13 = Next source A
 R14 = Next source B
 R15 = Next combination
 R16 = Resonance A and B

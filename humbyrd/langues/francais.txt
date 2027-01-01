@@ -1,4 +1,4 @@
-﻿# Original: 90f76bfb54b84988
+﻿# Original: bd356f0655566a7d
 # HumByrd - Français
 #
 # To change a text, edit what follows the = sign, save, then close and reopen the HumByrd window.
@@ -305,16 +305,18 @@ IA_PERMETTRE = Autoriser une IA à jouer
 IA_CLAUDE_D = HumByrd s’ajoute aux réglages de Claude.
 # Connect
 IA_CONNECTER = Connecter
-# Settings, MCP servers, Add. Paste the address.
-IA_CHATGPT_D = Réglages, Serveurs MCP, Ajouter. Collez l’adresse.
-# Copy address
-IA_ADRESSE = Copier l’adresse
+# HumByrd adds itself to ChatGPT's settings.
+IA_CHATGPT_D = HumByrd s’ajoute aux réglages de ChatGPT.
+# Quit ChatGPT and start it again.
+IA_CHATGPT_Q = Quittez ChatGPT, puis relancez-le.
+# ChatGPT's settings can't be read. Nothing was changed.
+IA_CHATGPT_X = Réglages de ChatGPT illisibles. Rien n’a été changé.
 # No Claude or ChatGPT on this PC: use text instead.
 IA_AUCUNE = Ni Claude ni ChatGPT sur ce PC : passez par le texte.
-# 1. Ask
-IA_DEMANDER = 1. Demander
 # My request:
 IA_DEMANDE = Ma demande :
+# 1. Ask
+IA_DEMANDER = 1. Demander
 # Paste them into your AI, then write your request.
 IA_DEMANDER_D = Collez-les dans votre IA, puis écrivez votre demande.
 # Copy instructions
@@ -329,10 +331,8 @@ IA_COLLER = Coller la réponse
 IA_ILLISIBLE = Réponse illisible. Copiez toute la réponse de l’IA.
 # Copied
 IA_COPIE = Copié
-# Quit Claude: right-click its icon near the clock.
-IA_QUITTER = Quittez Claude : clic droit sur son icône, près de l’horloge.
-# HumByrd waits, then reopens Claude.
-IA_ATTEND = HumByrd attend, puis rouvre Claude.
+# Quit Claude and start it again.
+IA_QUITTER = Quittez Claude, puis relancez-le.
 # Cancel
 IA_ANNULER = Annuler
 # Connected.
@@ -389,10 +389,10 @@ S_MOLETTE = Molette 2
 S_APPREND = Cliquez un numéro, puis bougez la commande du clavier.
 # Position A and B
 R0 = Position A et B
-# Next source A
-R13 = Source A suivante
 # Detune
 R1 = Detune
+# Next source A
+R13 = Source A suivante
 # Next source B
 R14 = Source B suivante
 # Next combination

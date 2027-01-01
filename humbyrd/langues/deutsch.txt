@@ -1,4 +1,4 @@
-﻿# Original: 373e2b14f61e6c26
+﻿# Original: 053dcd55fdb40de0
 # HumByrd - Deutsch
 #
 # To change a text, edit what follows the = sign, save, then close and reopen the HumByrd window.
@@ -305,16 +305,18 @@ IA_PERMETTRE = Einer KI das Spielen erlauben
 IA_CLAUDE_D = HumByrd trägt sich in die Einstellungen von Claude ein.
 # Connect
 IA_CONNECTER = Verbinden
-# Settings, MCP servers, Add. Paste the address.
-IA_CHATGPT_D = Einstellungen, MCP-Server, Hinzufügen. Adresse einfügen.
-# Copy address
-IA_ADRESSE = Adresse kopieren
+# HumByrd adds itself to ChatGPT's settings.
+IA_CHATGPT_D = HumByrd trägt sich in die Einstellungen von ChatGPT ein.
+# Quit ChatGPT and start it again.
+IA_CHATGPT_Q = ChatGPT beenden und neu starten.
+# ChatGPT's settings can't be read. Nothing was changed.
+IA_CHATGPT_X = Einstellungen von ChatGPT nicht lesbar. Nichts wurde geändert.
 # No Claude or ChatGPT on this PC: use text instead.
 IA_AUCUNE = Weder Claude noch ChatGPT auf diesem PC: Es geht auch per Text.
-# 1. Ask
-IA_DEMANDER = 1. Fragen
 # My request:
 IA_DEMANDE = Mein Wunsch:
+# 1. Ask
+IA_DEMANDER = 1. Fragen
 # Paste them into your AI, then write your request.
 IA_DEMANDER_D = In Ihre KI einfügen, dann Ihren Wunsch schreiben.
 # Copy instructions
@@ -329,10 +331,8 @@ IA_COLLER = Antwort einfügen
 IA_ILLISIBLE = Nicht lesbar. Kopieren Sie die ganze Antwort der KI.
 # Copied
 IA_COPIE = Kopiert
-# Quit Claude: right-click its icon near the clock.
-IA_QUITTER = Claude beenden: Rechtsklick auf das Symbol bei der Uhr.
-# HumByrd waits, then reopens Claude.
-IA_ATTEND = HumByrd wartet und öffnet Claude dann wieder.
+# Quit Claude and start it again.
+IA_QUITTER = Claude beenden und neu starten.
 # Cancel
 IA_ANNULER = Abbrechen
 # Connected.
@@ -389,10 +389,10 @@ S_MOLETTE = Rad 2
 S_APPREND = Nummer anklicken, dann den Regler am Keyboard bewegen.
 # Position A and B
 R0 = Position A und B
-# Next source A
-R13 = Nächste Quelle A
 # Detune
 R1 = Detune
+# Next source A
+R13 = Nächste Quelle A
 # Next source B
 R14 = Nächste Quelle B
 # Next combination
