@@ -1,4 +1,4 @@
-﻿# Original: 4fc4e7b9c44d5a2f
+﻿# Original: 373e2b14f61e6c26
 # HumByrd - Deutsch
 #
 # To change a text, edit what follows the = sign, save, then close and reopen the HumByrd window.
@@ -59,10 +59,10 @@ N_END = Ende
 MENU = Menü
 # Presets...
 M_PRESETS = Voreinstellungen...
-# Presets
-PRESETS = Voreinstellungen
 # Near
 PRES = Nah
+# Presets
+PRESETS = Voreinstellungen
 # Mode
 MODE = Modus
 # Manual
@@ -121,6 +121,24 @@ P_USINE = Schreibgeschützt. Bitte duplizieren.
 P_GARDE = Speichern, um ihn zu behalten.
 # Save it to keep it.
 P_NEUF = Speichern, um ihn zu behalten.
+# Exported.
+X_EXPORTE = Exportiert.
+# Preset imported.
+X_IMPORTE = Voreinstellung importiert.
+# %d presets imported.
+X_IMPORTES = %d Voreinstellungen importiert.
+# %d of %d imported.
+X_PARTIE = %d von %d importiert.
+# Already in your list.
+X_DEJA = Bereits vorhanden.
+# Your list is full: 64 at most.
+X_PLEIN = Liste voll: höchstens 64.
+# This file cannot be read.
+X_ILLISIBLE = Datei nicht lesbar.
+# Update HumByrd to open this file.
+X_RECENT = Bitte HumByrd aktualisieren.
+# The file could not be saved.
+X_ECHEC = Speichern nicht möglich.
 # Off
 DL_OFF = Aus
 # On
@@ -283,8 +301,8 @@ IA = KI-Steuerung
 IA_QUOI = Bitten Sie Ihre KI um einen Klang oder ein Stück: HumByrd spielt es.
 # Let an AI play
 IA_PERMETTRE = Einer KI das Spielen erlauben
-# Claude opens. Click Install.
-IA_CLAUDE_D = Claude öffnet sich. Klicken Sie auf Installieren.
+# HumByrd adds itself to Claude's settings.
+IA_CLAUDE_D = HumByrd trägt sich in die Einstellungen von Claude ein.
 # Connect
 IA_CONNECTER = Verbinden
 # Settings, MCP servers, Add. Paste the address.
@@ -311,6 +329,28 @@ IA_COLLER = Antwort einfügen
 IA_ILLISIBLE = Nicht lesbar. Kopieren Sie die ganze Antwort der KI.
 # Copied
 IA_COPIE = Kopiert
+# Quit Claude: right-click its icon near the clock.
+IA_QUITTER = Claude beenden: Rechtsklick auf das Symbol bei der Uhr.
+# HumByrd waits, then reopens Claude.
+IA_ATTEND = HumByrd wartet und öffnet Claude dann wieder.
+# Cancel
+IA_ANNULER = Abbrechen
+# Connected.
+IA_BRANCHE = Verbunden.
+# Disconnect
+IA_DECONNECTER = Trennen
+# Claude's settings can't be read. Nothing was changed.
+IA_CLAUDE_X = Einstellungen von Claude nicht lesbar. Nichts wurde geändert.
+# Other AI
+IA_AUTRE = Andere KI
+# Copy and paste, no connection.
+IA_AUTRE_D = Per Kopieren und Einfügen, ohne Verbindung.
+# Use text
+IA_TEXTE = Per Text
+# With any AI, by copy and paste.
+IA_TOUTE = Mit jeder KI, per Kopieren und Einfügen.
+# Back
+IA_RETOUR = Zurück
 # For example, ask: “Make a bell sound”.
 IA_EXEMPLE = Bitten Sie zum Beispiel: „Mach einen Glockenklang“.
 # Stop %s
@@ -349,10 +389,10 @@ S_MOLETTE = Rad 2
 S_APPREND = Nummer anklicken, dann den Regler am Keyboard bewegen.
 # Position A and B
 R0 = Position A und B
-# Detune
-R1 = Detune
 # Next source A
 R13 = Nächste Quelle A
+# Detune
+R1 = Detune
 # Next source B
 R14 = Nächste Quelle B
 # Next combination
