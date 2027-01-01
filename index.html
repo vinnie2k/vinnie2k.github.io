@@ -1,1 +1,55 @@
-<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>HumByrd</title><meta http-equiv="refresh" content="0; url=humbyrd/"><a href="humbyrd/">HumByrd</a></html>
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>vinnie2k, projets</title>
+<meta name="claude:search" content="Page d'accueil des projets de vinnie2k. Chaque projet a son image, une phrase et un lien vers sa propre page. Un seul projet pour l'instant : HumByrd, un synthétiseur gratuit pour Windows. Haut noir, liste sur fond blanc, en français et anglais.">
+<meta name="description" content="Les projets de vinnie2k.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Inter;font-weight:400;src:url(inter-Regular.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(inter-SemiBold.woff2)}
+@font-face{font-family:Inter;font-weight:800;src:url(inter-ExtraBold.woff2)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#050608;color:#e8ecf2;color-scheme:dark;font:17px/1.55 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.w{width:100%;max-width:1280px;margin-inline:auto;padding-inline:clamp(16px,4vw,48px)}
+p{text-wrap:pretty}a{color:inherit}img{display:block;width:100%;height:auto}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+nav{display:flex;justify-content:flex-end;gap:8px;padding-block:20px}
+nav button{font:600 15px Inter,sans-serif;min-width:48px;height:44px;border:0;border-radius:22px;background:#202a3c;color:#e8ecf2;cursor:pointer}
+nav button[aria-pressed=true]{background:#fff;color:#050608}
+h1{font-size:clamp(52px,7vw,88px);font-weight:800;line-height:1;letter-spacing:-.02em;margin:0 0 clamp(32px,4vw,56px) -.04em}
+main{flex:1;background:#fff;color:#050608;padding-block:clamp(32px,4vw,56px)}
+main :focus-visible{outline-color:#050608}
+h2{font-size:clamp(30px,4vw,42px);line-height:1.1;font-weight:800;margin:0 0 28px}
+.projet{display:grid;grid-template-columns:clamp(104px,18vw,220px) minmax(0,1fr) auto;gap:clamp(14px,2.5vw,32px);align-items:center;padding:clamp(12px,1.6vw,20px);background:#050608;color:#e8ecf2;border-radius:16px;text-decoration:none}
+.projet+.projet{margin-top:16px}
+.projet img{border:1px solid #2b3446;border-radius:8px}
+.projet h3{font-size:clamp(24px,3vw,34px);line-height:1.1;font-weight:800;letter-spacing:-.02em;margin:0 0 8px}
+.projet i{font-style:normal;color:#629fe4}.projet b{font-weight:800;color:#e6c568}
+.projet p{font-size:clamp(16px,1.6vw,19px);line-height:1.45;margin:0 0 6px}
+.projet small{display:block;color:#a3adbd;font-size:15px}
+.projet svg{margin-right:clamp(0px,1vw,12px)}
+.projet:hover{background:#151c29}
+footer{padding-block:28px;color:#a3adbd;font-size:15px}
+@media(max-width:820px){nav{padding-block:14px}}
+@media(max-width:600px){.projet{grid-template-columns:104px minmax(0,1fr)}.projet svg{display:none}}
+</style></head><body>
+<header class="w"><nav aria-label="Langue"><button id="fr">FR</button><button id="en">EN</button></nav>
+<h1>vinnie2k</h1></header>
+<main><div class="w"><h2 data-en="Projects">Projets</h2>
+
+<!-- Un projet = un bloc <a class="projet">. Pour en ajouter un, copier ce bloc ; l’anglais est dans data-en. data-img : début du nom de l'image, suivi de fr.webp ou en.webp ; à enlever si l'image est la même partout. -->
+<a class="projet" href="humbyrd/"><img src="humbyrd/application-fr.webp" data-img="humbyrd/application-" width="1900" height="1517" alt="">
+<div><h3><i>Hum</i><b>Byrd</b></h3>
+<p data-en="A simple synth for making your first sounds, with or without a keyboard.">Un synthé simple pour créer ses premiers sons, avec ou sans clavier.</p>
+<small data-en="Free, for Windows.">Gratuit, pour Windows.</small></div>
+<svg width="26" height="20" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m10 1 6 6-6 6M16 7H0"/></svg></a>
+
+</div></main>
+<footer class="w"><a href="https://github.com/vinnie2k">GitHub</a></footer>
+<script>{
+const E=[...document.querySelectorAll('[data-en]')],L=['fr','en'];for(const e of E)e.dataset.fr=e.textContent;
+const go=l=>{for(const e of E)e.textContent=e.dataset[l];for(const i of document.querySelectorAll('[data-img]'))i.src=i.dataset.img+l+'.webp';document.documentElement.lang=l;for(const k of L)document.getElementById(k).setAttribute('aria-pressed',k===l)};
+for(const k of L)document.getElementById(k).onclick=()=>{go(k);try{localStorage.langue=k}catch{}};
+let l;try{l=localStorage.langue}catch{}
+l=l||navigator.language.slice(0,2);go(L.includes(l)?l:'en');
+}</script></body></html>
