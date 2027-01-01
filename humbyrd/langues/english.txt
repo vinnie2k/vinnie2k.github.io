@@ -1,4 +1,4 @@
-﻿# Original: e1523601e9b1afa1
+﻿# Original: 8fc6c51899c50c0b
 # HumByrd - English
 #
 # To change a text, edit what follows the = sign, save, then close and reopen the HumByrd window.
@@ -135,6 +135,34 @@ J0 = Q to !
 JD0 = Plays notes.
 J1 = Y and X
 JD1 = Octave down, octave up.
+W_TITRE = Windows warning
+W_CAUSE = Windows warns you every time you open HumByrd, because it is not secured by Microsoft.
+W_OUI = Yes
+W_NON = No
+W_EFFET = HumByrd can remove this warning, for this app only.
+W_QUESTION = Stop showing it?
+M_IA = AI control...
+IA = AI control
+IA_QUOI = Ask your AI for a sound or a piece: HumByrd plays it.
+IA_PERMETTRE = Let an AI play
+IA_CLAUDE_D = Claude opens. Click Install.
+IA_CONNECTER = Connect
+IA_CHATGPT_D = Settings, MCP servers, Add. Paste the address.
+IA_ADRESSE = Copy address
+IA_AUCUNE = No Claude or ChatGPT on this PC: use text instead.
+IA_DEMANDER = 1. Ask
+IA_DEMANDE = My request:
+IA_DEMANDER_D = Paste them into your AI, then write your request.
+IA_CONSIGNES = Copy instructions
+IA_ECOUTER = 2. Listen
+IA_ECOUTER_D = Copy the AI's answer: HumByrd plays it.
+IA_COLLER = Paste answer
+IA_ILLISIBLE = Not readable. Copy the AI's whole answer.
+IA_COPIE = Copied
+IA_EXEMPLE = For example, ask: “Make a bell sound”.
+IA_ARRET = Stop %s
+IA_NOM = the AI
+IA_INTRO = These are the instructions for HumByrd, my synthesizer. My request is at the very end.
 CLAVIER = Keyboard
 M_SON = Audio and MIDI...
 SON = Audio and MIDI

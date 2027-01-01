@@ -1,4 +1,4 @@
-﻿# Original: bc2c9b8b5eb42c49
+﻿# Original: 5151afaf5d1429d6
 # HumByrd - Français
 #
 # To change a text, edit what follows the = sign, save, then close and reopen the HumByrd window.
@@ -263,6 +263,62 @@ JD0 = Joue des notes.
 J1 = Y et X
 # Octave down, octave up.
 JD1 = Octave plus basse, plus haute.
+# Windows warning
+W_TITRE = Avertissement de Windows
+# Windows warns you every time you open HumByrd, because it is not secured by Microsoft.
+W_CAUSE = Windows vous avertit à chaque ouverture parce que HumByrd n’est pas sécurisé par Microsoft.
+# Yes
+W_OUI = Oui
+# No
+W_NON = Non
+# HumByrd can remove this warning, for this app only.
+W_EFFET = HumByrd peut retirer cet avertissement, pour cette application seulement.
+# Stop showing it?
+W_QUESTION = Ne plus l’afficher ?
+# AI control...
+M_IA = Pilotage par IA...
+# AI control
+IA = Pilotage par IA
+# Ask your AI for a sound or a piece: HumByrd plays it.
+IA_QUOI = Demandez un son ou un morceau à votre IA : HumByrd le joue.
+# Let an AI play
+IA_PERMETTRE = Autoriser une IA à jouer
+# Claude opens. Click Install.
+IA_CLAUDE_D = Claude s’ouvre. Cliquez Installer.
+# Connect
+IA_CONNECTER = Connecter
+# Settings, MCP servers, Add. Paste the address.
+IA_CHATGPT_D = Réglages, Serveurs MCP, Ajouter. Collez l’adresse.
+# Copy address
+IA_ADRESSE = Copier l’adresse
+# No Claude or ChatGPT on this PC: use text instead.
+IA_AUCUNE = Ni Claude ni ChatGPT sur ce PC : passez par le texte.
+# 1. Ask
+IA_DEMANDER = 1. Demander
+# My request:
+IA_DEMANDE = Ma demande :
+# Paste them into your AI, then write your request.
+IA_DEMANDER_D = Collez-les dans votre IA, puis écrivez votre demande.
+# Copy instructions
+IA_CONSIGNES = Copier les consignes
+# 2. Listen
+IA_ECOUTER = 2. Écouter
+# Copy the AI's answer: HumByrd plays it.
+IA_ECOUTER_D = Copiez la réponse de l’IA : HumByrd la joue.
+# Paste answer
+IA_COLLER = Coller la réponse
+# Not readable. Copy the AI's whole answer.
+IA_ILLISIBLE = Réponse illisible. Copiez toute la réponse de l’IA.
+# Copied
+IA_COPIE = Copié
+# For example, ask: “Make a bell sound”.
+IA_EXEMPLE = Demandez, par exemple : « Crée un son de cloche ».
+# Stop %s
+IA_ARRET = Arrêter %s
+# the AI
+IA_NOM = l’IA
+# These are the instructions for HumByrd, my synthesizer. My request is at the very end.
+IA_INTRO = Voici les consignes de HumByrd, mon synthétiseur. Ma demande est tout à la fin.
 # Keyboard
 CLAVIER = Clavier
 # Audio and MIDI...
